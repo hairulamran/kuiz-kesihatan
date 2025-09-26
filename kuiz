@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuiz Kesihatan</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0; padding: 0;
+      background: #f0f9f9;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h2, h3 {
+      text-align: center;
+      color: #006666;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background: #009999;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #007777;
+    }
+    .question {
+      margin-top: 20px;
+    }
+    .options label {
+      font-weight: normal;
+    }
+    .result {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      .container { padding: 15px; }
+      button { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Kuiz Kesihatan</h2>
+    <form id="quizForm">
+      <label>Nama:</label>
+      <input type="text" id="nama" required>
+      
+      <label>No Telefon:</label>
+      <input type="text" id="telefon" required>
+      
+      <label>Email:</label>
+      <input type="email" id="email" required>
+
+      <h3>Soalan Kuiz</h3>
+
+      <!-- Soalan 1 -->
+      <div class="question">
+        <p>1. Berapakah jumlah gelas air yang disarankan diminum setiap hari untuk orang dewasa?</p>
+        <div class="options">
+          <label><input type="radio" name="q1" value="a"> 2 gelas</label><br>
+          <label><input type="radio" name="q1" value="b"> 4 gelas</label><br>
+          <label><input type="radio" name="q1" value="c"> 8 gelas</label><br>
+          <label><input type="radio" name="q1" value="d"> 12 gelas</label>
+        </div>
+      </div>
+
+      <!-- Soalan 2 -->
+      <div class="question">
+        <p>2. Apakah organ utama yang dipengaruhi oleh penyakit diabetes?</p>
+        <div class="options">
+          <label><input type="radio" name="q2" value="a"> Jantung</label><br>
+          <label><input type="radio" name="q2" value="b"> Buah pinggang</label><br>
+          <label><input type="radio" name="q2" value="c"> Hati</label><br>
+          <label><input type="radio" name="q2" value="d"> Pankreas</label>
+        </div>
+      </div>
+
+      <!-- Soalan 3 -->
+      <div class="question">
+        <p>3. Apakah vitamin yang dihasilkan apabila kulit terdedah kepada cahaya matahari?</p>
+        <div class="options">
+          <label><input type="radio" name="q3" value="a"> Vitamin A</label><br>
+          <label><input type="radio" name="q3" value="b"> Vitamin C</label><br>
+          <label><input type="radio" name="q3" value="c"> Vitamin D</label><br>
+          <label><input type="radio" name="q3" value="d"> Vitamin E</label>
+        </div>
+      </div>
+
+      <!-- Soalan 4 -->
+      <div class="question">
+        <p>4. Apakah kadar denyutan jantung normal bagi orang dewasa ketika berehat?</p>
+        <div class="options">
+          <label><input type="radio" name="q4" value="a"> 20–40 denyutan/minit</label><br>
+          <label><input type="radio" name="q4" value="b"> 40–60 denyutan/minit</label><br>
+          <label><input type="radio" name="q4" value="c"> 60–100 denyutan/minit</label><br>
+          <label><input type="radio" name="q4" value="d"> 100–140 denyutan/minit</label>
+        </div>
+      </div>
+
+      <!-- Soalan 5 -->
+      <div class="question">
+        <p>5. Apakah sumber utama kalsium dalam diet harian?</p>
+        <div class="options">
+          <label><input type="radio" name="q5" value="a"> Sayur-sayuran hijau</label><br>
+          <label><input type="radio" name="q5" value="b"> Produk tenusu</label><br>
+          <label><input type="radio" name="q5" value="c"> Daging merah</label><br>
+          <label><input type="radio" name="q5" value="d"> Minyak masak</label>
+        </div>
+      </div>
+
+      <!-- Soalan 6 -->
+      <div class="question">
+        <p>6. Apakah jenis lemak yang dianggap baik untuk kesihatan jantung?</p>
+        <div class="options">
+          <label><input type="radio" name="q6" value="a"> Lemak trans</label><br>
+          <label><input type="radio" name="q6" value="b"> Lemak tepu</label><br>
+          <label><input type="radio" name="q6" value="c"> Lemak tak tepu</label><br>
+          <label><input type="radio" name="q6" value="d"> Lemak haiwan</label>
+        </div>
+      </div>
+
+      <!-- Soalan 7 -->
+      <div class="question">
+        <p>7. Apakah nama hormon yang mengawal paras gula dalam darah?</p>
+        <div class="options">
+          <label><input type="radio" name="q7" value="a"> Adrenalin</label><br>
+          <label><input type="radio" name="q7" value="b"> Insulin</label><br>
+          <label><input type="radio" name="q7" value="c"> Kortisol</label><br>
+          <label><input type="radio" name="q7" value="d"> Glukagon</label>
+        </div>
+      </div>
+
+      <!-- Soalan 8 -->
+      <div class="question">
+        <p>8. Apakah penyakit yang sering dikaitkan dengan tekanan darah tinggi?</p>
+        <div class="options">
+          <label><input type="radio" name="q8" value="a"> Osteoporosis</label><br>
+          <label><input type="radio" name="q8" value="b"> Stroke</label><br>
+          <label><input type="radio" name="q8" value="c"> Influenza</label><br>
+          <label><input type="radio" name="q8" value="d"> Kanser kulit</label>
+        </div>
+      </div>
+
+      <!-- Soalan 9 -->
+      <div class="question">
+        <p>9. Berapakah jumlah waktu tidur yang disyorkan untuk orang dewasa?</p>
+        <div class="options">
+          <label><input type="radio" name="q9" value="a"> 3–4 jam</label><br>
+          <label><input type="radio" name="q9" value="b"> 5–6 jam</label><br>
+          <label><input type="radio" name="q9" value="c"> 7–9 jam</label><br>
+          <label><input type="radio" name="q9" value="d"> 10–12 jam</label>
+        </div>
+      </div>
+
+      <!-- Soalan 10 -->
+      <div class="question">
+        <p>10. Senaman aerobik seperti berjalan dan berenang memberi manfaat utama kepada:</p>
+        <div class="options">
+          <label><input type="radio" name="q10" value="a"> Kekuatan tulang</label><br>
+          <label><input type="radio" name="q10" value="b"> Sistem pernafasan</label><br>
+          <label><input type="radio" name="q10" value="c"> Sistem kardiovaskular</label><br>
+          <label><input type="radio" name="q10" value="d"> Daya ingatan</label>
+        </div>
+      </div>
+
+      <button type="button" onclick="hantarJawapan()">Hantar Jawapan</button>
+    </form>
+
+    <div id="result" class="result"></div>
+  </div>
+
+  <script>
+    const jawapanBetul = {
+      q1: "c", q2: "d", q3: "c", q4: "c", q5: "b",
+      q6: "c", q7: "b", q8: "b", q9: "c", q10: "c"
+    };
+
+    function hantarJawapan() {
+      const form = document.getElementById("quizForm");
+      let skor = 0;
+      let total = Object.keys(jawapanBetul).length;
+
+      for (let key in jawapanBetul) {
+        const pilihan = form.querySelector(`input[name="${key}"]:checked`);
+        if (pilihan && pilihan.value === jawapanBetul[key]) {
+          skor++;
+        }
+      }
+
+      let markah = (skor / total) * 100;
+      let status = markah >= 80 ? "LULUS" : "GAGAL";
+
+      const nama = document.getElementById("nama").value;
+      const telefon = document.getElementById("telefon").value;
+      const email = document.getElementById("email").value;
+
+      document.getElementById("result").innerHTML = 
+        `Markah: ${skor}/${total} (${markah.toFixed(0)}%) - <span style="color:${status==='LULUS'?'green':'red'}">${status}</span>`;
+
+      let mesej = `Nama: ${nama}%0aTelefon: ${telefon}%0aEmail: ${email}%0aMarkah: ${skor}/${total} (${markah.toFixed(0)}%)%0aStatus: ${status}`;
+      let url = `https://wa.me/60102941279?text=${mesej}`;
+      window.open(url, "_blank");
+    }
+  </script>
+</body>
+</html>
